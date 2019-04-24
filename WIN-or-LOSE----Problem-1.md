@@ -12,6 +12,7 @@ Player	Villain	RESULT
 150	90	WIN
 
 **Input Format**
+
 The first line of input consist of number of test cases, T.
 
 The first line of each test case consist of number of villains and player, N.
@@ -23,6 +24,7 @@ The third line of each test case consist of N space separated energy of players.
 
 
 **Constraints**
+
 1<= T <=10
 
 1<= N <=1000
@@ -35,23 +37,31 @@ The third line of each test case consist of N space separated energy of players.
 For each test case, Print WIN if all villains can be killed else print LOSE in separate lines.
 
 **Sample TestCase 1**
+
 **Input**
+
 1
 6
 112 243 512 343 90 478 
 500 789 234 400 452 150
+
 **Output**
+
 WIN
 
 **Explanation**
+
 For the given test case, If we shuffle the players and villains, we can observe that all the villains can be killed by players.
 
 
 
 
 As all the villains can be killed by the players, MAXI will WIN the game. Thus, the final output is WIN.
+
 **Sample TestCase 2**
+
 **Input**
+
 2
 6
 10 20 50 100 500 400 
@@ -61,15 +71,23 @@ As all the villains can be killed by the players, MAXI will WIN the game. Thus, 
 40 50 60 70 80
 
 **Output**
+
 LOSE
 WIN
 
 Time Limit(X):
+
 1.00 sec(s) for each input.
+
 Memory Limit:
+
 512 MB
+
 Source Limit:
+
 100 KB
+
 Allowed Languages:
+
 C, C++, C++11, C++14, C#, Java, Java 8, Kotlin, PHP, PHP 7, Python, Python 3, Perl, Ruby, Node Js, Scala, Clojure, Haskell, Lua, Erlang, Swift, VBnet, Js, Objc, Pascal, Go, F#, D, Groovy, Tcl, Ocaml, Smalltalk, Cobol, Racket, Bash, GNU Octave, Rust, Common LISP, R, Julia, Fortran, Ada, Prolog, Icon, Elixir, CoffeeScript, Brainfuck, Pypy, Lolcode, Nim, Picolisp, Pike, pypy3
 
